@@ -1,0 +1,6 @@
+{
+  "name": "Kelime Avcıları: Anlam Bilgisi Takım Yarışması",
+  "description": "4. sınıf düzeyine uygun gerçek, mecaz ve terim anlamlı kelimeler 10 sayfalık interaktif akıllı tahta takım yarışması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
